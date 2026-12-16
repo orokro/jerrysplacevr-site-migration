@@ -33,4 +33,7 @@ Copy this folder's contents (including `.htaccess`) to the new Apache docroot, e
 
     sudo certbot --apache -d jerrysplacevr.com -d www.jerrysplacevr.com
 
+To preview locally, serve the folder (e.g. `python -m http.server`) instead of opening
+index.html as a file: YouTube embeds refuse to play from file:// pages.
+
 README.md doesn't need to go to the server.
